@@ -35,6 +35,14 @@ so highs, lows and breakout times can differ from SIP. The paper period
 measures this gap; if it turns out to matter, a paid SIP subscription goes in
 [[ledger]] as a decision.
 
+## News API
+
+Checked 2026-11-30 with our keys (`GET /v1beta1/news`): works on the free
+plan, but **history only starts 2026-04-29**, all from one source
+(fiscal.ai). AAPL had about 40–50 items a month. Nothing earlier (2024–25
+queries return zero). So a news-driven backtest can only use
+2026-04-29 onward; for older events, use SEC EDGAR filing timestamps.
+
 ## Paper trading realism
 
 Paper fills are simulated by Alpaca: generally optimistic on fills and with no

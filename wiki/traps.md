@@ -44,6 +44,16 @@ happened here.
   Alpaca's API on 2026-07-06 "following the FINRA intraday-margin migration",
   so the old rule appears to be replaced by intraday margin requirements. Read
   the current FINRA and Alpaca rules before going live (unverified beyond that warning).
+- **Hindsight inside the model.** An AI that judges 2024–25 headlines (Claude,
+  or any model trained after them) may already know what happened next, so a
+  backtest of "AI reads the news" looks better than it can be live. Guard:
+  text-based signals are judged only on news after the model's training
+  cutoff, or forward in paper trading. Jev's makers say it is trained only on
+  synthetic data, which would help, but that is their claim ([[jev]]).
+- **Web pages are not timestamped evidence.** Articles get edited and search
+  results today reflect hindsight. Guard: only use sources with a reliable
+  publish time (Alpaca news, SEC EDGAR acceptance times), and only data from
+  before the signal bar.
 - **Going live because paper "felt good".** Guard: [[go-live]] is a written
   checklist and the owner signs it in [[decisions]].
 
