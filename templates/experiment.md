@@ -21,7 +21,7 @@ What exactly is being tested, against what baseline. Strategy: [[<strategy-page>
 | In-sample period | |
 | Out-of-sample period | |
 | Costs | 2 bps per side (plus a 5 bps check) |
-| Starting equity | $25,000 |
+| Starting equity | $100,000 (matches the paper account) |
 
 ## Pass bar (written and committed BEFORE any run)
 

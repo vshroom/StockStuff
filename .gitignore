@@ -32,3 +32,6 @@ KILL
 raw/**/*.mp4
 raw/**/*.mov
 raw/**/*.zip
+
+# Logs from long-running commands
+data/*.log

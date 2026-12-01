@@ -14,8 +14,12 @@ matter for this lab.
 2. In the dashboard, switch to the **Paper** account (top-left account picker).
 3. Generate API keys there. Paper keys only work on the paper account.
 4. `copy .env.example .env`, paste `ALPACA_API_KEY` and `ALPACA_SECRET_KEY`.
-5. The paper account starts with simulated cash; it can be reset in the
-   dashboard. Set it to $25,000 so results match the backtest default.
+5. The paper account starts with $100,000 of simulated cash, and the backtest
+   default matches it. Sizing is a percentage of equity, so the amount only
+   scales dollar figures, not R or percentages.
+
+Done by the owner on 2026-11-30. Connection check that day: account ACTIVE,
+equity $100,000, buying power $200,000 (2× margin), shorting enabled.
 
 ## Data feeds
 

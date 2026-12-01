@@ -39,7 +39,7 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--start")
     b.add_argument("--end")
     b.add_argument("--param", action="append", help="key=value, repeatable")
-    b.add_argument("--equity", type=float, default=25_000)
+    b.add_argument("--equity", type=float, default=100_000)
     b.add_argument("--slippage-bps", type=float, default=2.0)
     b.add_argument("--name", help="label for data/runs/<stamp>-<name>/")
 

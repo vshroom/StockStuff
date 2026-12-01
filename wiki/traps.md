@@ -38,10 +38,12 @@ happened here.
 - **Survivorship bias.** Testing only today's winners (NVDA, say) flatters any
   long strategy. Guard: include ETFs and note it when the universe is
   hand-picked.
-- **Pattern day trader rule (US).** Margin accounts have needed $25k of equity
-  to make four or more day trades in five business days. FINRA has been
-  reworking this rule, so check the current version before going live
-  (unverified as of 2026-11-30).
+- **Pattern day trader rule (US).** Margin accounts used to need $25k of equity
+  to make four or more day trades in five business days. alpaca-py's own
+  deprecation warning (seen 2026-11-30) says the PDT flag was removed from
+  Alpaca's API on 2026-07-06 "following the FINRA intraday-margin migration",
+  so the old rule appears to be replaced by intraday margin requirements. Read
+  the current FINRA and Alpaca rules before going live (unverified beyond that warning).
 - **Going live because paper "felt good".** Guard: [[go-live]] is a written
   checklist and the owner signs it in [[decisions]].
 

@@ -146,7 +146,7 @@ class Result:
 
 
 def run_backtest(strategy_name: str, params: dict, frames: dict[str, pd.DataFrame],
-                 start_equity: float = 25_000.0, risk: RiskConfig = RiskConfig(),
+                 start_equity: float = 100_000.0, risk: RiskConfig = RiskConfig(),
                  cost: CostModel = CostModel()) -> Result:
     """frames: symbol -> minute bars (any tz-aware index). Returns trades, daily equity, metrics."""
     by_day: dict = {}

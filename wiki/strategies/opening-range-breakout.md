@@ -42,8 +42,7 @@ so any edge is likely small and may have been competed away (unverified).
 | Experiment | Period | Verdict |
 |---|---|---|
 | random-walk control (unit test, not a page) | synthetic, 250 days × 10 symbols | as expected: −0.09R/trade, t = −3.4 (costs only) |
-
-Next: `orb-baseline` on real data, written with its pass bar first.
+| [[orb-baseline]] | IS 2024-11 → 2025-12, OOS 2026-01 → 2026-10 | PENDING |
 
 ## Notes
 
