@@ -8,6 +8,20 @@ information.
 
 ---
 
+## 2026-11-30 — Opening-range breakout PARKED
+
+[[orb-baseline]] failed in-sample: all 7 pre-planned variants lost money after
+costs (best −0.028R/trade), and before costs it was +0.011R, t = 0.54 — no
+edge. The out-of-sample period (2026-01 → 2026-10) was **not** used, so it
+stays clean for the next experiment. Not KILLED because the strategy made
+money in the volatile spring of 2025; a volatility filter is the revive
+trigger, tested as its own experiment.
+
+## 2026-11-30 — Backtest equity $100k
+
+The paper account starts at $100,000, so the backtest default matches it.
+Sizing is a percentage of equity, so this changes dollar figures only.
+
 ## 2026-11-30 — Setup decisions
 
 - **Alpaca for paper trading and data.** Free paper account with a real API,

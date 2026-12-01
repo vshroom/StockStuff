@@ -18,3 +18,15 @@ Grep it; don't read it front to back once it's long.
 - Wrote the [[go-live]] gate before any results. Recorded setup choices in
   [[decisions]]. Read about [[jev]]; parked it until there is a baseline.
 - Next: Alpaca keys, data download, `orb-baseline` experiment ([[status]]).
+
+## 2026-11-30 — First backtest: ORB fails
+
+- Owner set up the Alpaca paper account ($100k). Connection check passed.
+  alpaca-py says the PDT flag was dropped after FINRA's intraday-margin
+  change ([[traps]]).
+- Downloaded two years of SIP minute bars for 10 symbols; data checked clean.
+- Pre-registered [[orb-baseline]] (commit 9abff03), then ran 7 in-sample
+  variants. All lost after costs; before costs, no edge (t = 0.54). Verdict
+  FAIL; out-of-sample left unused. [[opening-range-breakout]] PARKED.
+- Lessons: costs are ~0.04R/trade and dominate; ORB worked only in the
+  volatile spring of 2025; the "SPY/QQQ looked best" subset is noise (t = 0.41).

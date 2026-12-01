@@ -4,7 +4,9 @@
 at the other side of the range, target 2R, flat by 15:55. The first strategy,
 chosen to learn the full loop on.
 
-**Status**: QUEUED — coded and unit-tested; no real-data backtest yet.
+**Status**: PARKED — [[orb-baseline]] FAILED on 2026-11-30 (−0.03R/trade after
+costs, no edge before costs). Revive trigger: a volatility-regime filter
+experiment, judged on the clean out-of-sample period.
 
 **Last updated**: 2026-11-30
 
@@ -42,10 +44,12 @@ so any edge is likely small and may have been competed away (unverified).
 | Experiment | Period | Verdict |
 |---|---|---|
 | random-walk control (unit test, not a page) | synthetic, 250 days × 10 symbols | as expected: −0.09R/trade, t = −3.4 (costs only) |
-| [[orb-baseline]] | IS 2024-11 → 2025-12, OOS 2026-01 → 2026-10 | PENDING |
+| [[orb-baseline]] | IS 2024-11 → 2025-12 (OOS unused) | FAIL: best variant −0.028R, t −1.49; 7 variants |
 
 ## Notes
 
 - Full-range stops on wide-range days mean few shares; the size cap rarely binds.
+- 2026-11-30: most trades (55%) end at the 15:55 close, not at stop or target:
+  breakouts on these names tend to drift, not run.
 - Worth testing later: a stop at the range midpoint, a VWAP filter, longs only
   in ETFs. One change per experiment.
