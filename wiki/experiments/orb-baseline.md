@@ -112,4 +112,7 @@ What was learned:
 4. **The SPY/QQQ "winner" is a trap to avoid**: picking the best 2 of 10
    symbols after the fact always finds something.
 
+For context ([[benchmarks]]): over the same period buy-and-hold SPY made
++21.7% and T-bills +4.9%, against ORB v1's −25.7%.
+
 Next: see [[pipeline]] for the follow-up ideas this raised.

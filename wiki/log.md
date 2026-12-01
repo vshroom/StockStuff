@@ -30,3 +30,11 @@ Grep it; don't read it front to back once it's long.
   FAIL; out-of-sample left unused. [[opening-range-breakout]] PARKED.
 - Lessons: costs are ~0.04R/trade and dominate; ORB worked only in the
   volatile spring of 2025; the "SPY/QQQ looked best" subset is noise (t = 0.41).
+
+## 2026-11-30 — Benchmarks added
+
+- Owner asked about Jev and how results compare with SPY and long bonds.
+  Pulled dividend-adjusted daily bars: in-sample SPY +21.7%, QQQ +27.8%, TLT
+  −0.5%, AGG +6.5%, T-bills +4.9%, 60/40 +13.0% vs ORB −25.7% ([[benchmarks]]).
+- Tightened [[go-live]] with criterion 11: beat buy-and-hold SPY on Sharpe
+  and clearly beat T-bills. Jev still unused, waiting on a baseline ([[jev]]).

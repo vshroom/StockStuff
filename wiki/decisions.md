@@ -8,6 +8,14 @@ information.
 
 ---
 
+## 2026-11-30 — Strategies must beat buy-and-hold, not just zero
+
+The owner asked how results compare with holding SPY and long bonds. Over the
+ORB in-sample period SPY made +21.7%, T-bills +4.9%, ORB −25.7%
+([[benchmarks]]). Added [[go-live]] criterion 11: a strategy must beat
+buy-and-hold SPY on Sharpe and clearly beat T-bills. This tightens the gate,
+which is allowed; loosening is not.
+
 ## 2026-11-30 — Opening-range breakout PARKED
 
 [[orb-baseline]] failed in-sample: all 7 pre-planned variants lost money after

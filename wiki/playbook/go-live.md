@@ -26,6 +26,7 @@ All must hold for **one strategy with frozen code and params**. The
 | 8 | Every paper day has a reviewed [[journal]] page |
 | 9 | The current US pattern-day-trader rule has been checked and the account type fits it ([[traps]]) |
 | 10 | The owner has chosen a starting amount **they can afford to lose entirely**, written in [[decisions]] |
+| 11 | Added 2026-11-30 (a tightening, allowed): over the out-of-sample backtest, the strategy beats buy-and-hold SPY on Sharpe, and its annualized return beats T-bills (BIL) by a clear margin. Otherwise holding an index fund is the better use of the money ([[benchmarks]]) |
 
 If any criterion fails, the verdict is NOT YET or KILL. Say which.
 

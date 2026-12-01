@@ -43,6 +43,7 @@ in [[journal]].
 
 | Page | What it holds |
 |---|---|
+| [[benchmarks]] | what buy-and-hold SPY, QQQ, bonds and T-bills made over our test periods: the bar to beat |
 | [[ledger]] | paper account results by week, and every real dollar spent |
 | [[glossary]] | R, expectancy, drawdown, slippage, in/out-of-sample and the rest |
 | [[log]] | append-only record of every session. Grep it; don't read it front to back |
