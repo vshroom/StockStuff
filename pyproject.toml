@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stockstuff"
+version = "0.1.0"
+description = "Paper day-trading lab: backtest intraday strategies, paper trade them on Alpaca, learn from the results."
+requires-python = ">=3.11"
+dependencies = [
+    "alpaca-py>=0.30",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pyarrow>=15",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

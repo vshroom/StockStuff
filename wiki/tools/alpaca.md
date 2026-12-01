@@ -1,0 +1,42 @@
+# Alpaca — broker and market data
+
+**Summary**: The broker API behind paper trading and the source of minute bars.
+Setup steps, the two data feeds and why they differ, and the limits that
+matter for this lab.
+
+**Last updated**: 2026-11-30
+
+---
+
+## Setup (owner)
+
+1. Sign up at https://alpaca.markets (free).
+2. In the dashboard, switch to the **Paper** account (top-left account picker).
+3. Generate API keys there. Paper keys only work on the paper account.
+4. `copy .env.example .env`, paste `ALPACA_API_KEY` and `ALPACA_SECRET_KEY`.
+5. The paper account starts with simulated cash; it can be reset in the
+   dashboard. Set it to $25,000 so results match the backtest default.
+
+## Data feeds
+
+| Feed | What | Used for |
+|---|---|---|
+| `sip` | every US exchange (the consolidated tape) | historical bars for backtests |
+| `iex` | the IEX exchange only, a few percent of volume | real-time bars on the free plan, so paper trading |
+
+On the free plan, SIP history is available except the most recent ~15 minutes,
+and real-time data is IEX only (unverified as of 2026-11-30; check
+https://docs.alpaca.markets if `fetch` errors). Effect: IEX bars are thinner,
+so highs, lows and breakout times can differ from SIP. The paper period
+measures this gap; if it turns out to matter, a paid SIP subscription goes in
+[[ledger]] as a decision.
+
+## Paper trading realism
+
+Paper fills are simulated by Alpaca: generally optimistic on fills and with no
+market impact. Treat paper results as an upper bound on live (see [[traps]]).
+
+## Rules that apply when live
+
+Pattern day trader rule, settlement on cash accounts, short-selling needs a
+margin account and shares available to borrow. All checked at [[go-live]].

@@ -1,0 +1,34 @@
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Local-only Claude Code settings
+.claude/settings.local.json
+
+# Secrets never go in the repo
+.env
+*.env
+!.env.example
+*.pem
+*.key
+
+# Downloaded market data and backtest output are rebuilt, not committed.
+# The bot's daily journals (data/journal/) ARE committed: they are the record.
+data/bars/
+data/runs/
+
+# The kill switch is a local file, never committed
+KILL
+
+# Large media: keep a summary in raw/ instead
+raw/**/*.mp4
+raw/**/*.mov
+raw/**/*.zip
