@@ -8,6 +8,13 @@ information.
 
 ---
 
+## 2026-11-30 — Real money is managed in MoneyBrain
+
+The owner's real finances now live in a separate private repo, MoneyBrain.
+StockStuff stays a fake-money lab. Any real trading money is capped and
+gated there (its fun-money page: emergency fund full, no high-interest debt,
+an amount the owner can lose entirely) on top of [[go-live]] here.
+
 ## 2026-11-30 — Strategies must beat buy-and-hold, not just zero
 
 The owner asked how results compare with holding SPY and long bonds. Over the
